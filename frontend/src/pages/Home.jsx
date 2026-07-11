@@ -71,7 +71,7 @@ export default function Home() {
               Central de Resultados
             </p>
 
-            <h1>Copa do Mundo 2026</h1>
+            <h1>Copa do Mundo 2022</h1>
 
             <p>
               Acompanhe jogos, placares e classificações
@@ -263,7 +263,7 @@ export default function Home() {
       )}
 
       <footer className="rodape">
-        Central de Resultados — Projeto Fullstack 2026
+        Central de Resultados — Projeto Fullstack 2022
       </footer>
     </div>
   );
